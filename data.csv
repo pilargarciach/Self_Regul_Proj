@@ -1,0 +1,90 @@
+ID,Pre,Post,Group,Gender,Age,Country,Program,Q1,Q2,Q3,Q4,Q5,Q6,Q7,Q8,Q9,Q10,Q11,Q12,Q13,Q14,Q15,Q16,Q17
+A01285825,60,60,2,Female,20,Mexicana,Mechanics,1,3,5,1,4,1,4,1,1,2,1,3,4,3,5,1,2
+A00838702,50,60,1,Female,20,Mexicana,Computational Technologies,2,5,5,1,4,2,4,3,2,3,2,1,5,5,5,5,5
+A00839922,40,50,2,Male,19,Mexicana,Industrial,1,1,5,4,3,5,3,1,1,5,5,5,5,1,5,5,5
+A01285835,60,80,2,Female,20,Mexicana,Mechatronics,3,5,5,1,3,1,4,2,1,3,4,5,5,4,4,2,5
+A00838490,70,40,1,Male,19,Mexicana,Mechanics,2,4,4,1,3,1,4,2,2,3,3,4,4,5,3,2,1
+A00840058,60,50,2,Male,19,Mexicana,Mechanics,4,1,5,4,5,3,4,1,3,3,3,5,3,3,5,3,5
+A00840185,60,50,4,Female,20,Mexicana,Mechanics,4,4,5,1,4,5,5,3,2,4,1,3,5,1,5,5,5
+A01572041,100,90,1,Female,19,Mexicana,Biomedics,3,2,4,1,4,3,3,2,1,4,4,4,4,3,4,3,3
+A00838474,80,80,2,Female,20,Mexicana,Innovation and Transformation ,1,1,5,3,5,1,5,3,3,5,1,5,5,1,5,3,5
+A00839215,60,60,1,Female,20,Mexicana,Industrial,5,4,4,2,3,2,3,2,2,3,1,4,5,3,5,2,5
+A01178438,60,60,4,Female,20,Mexicana,Industrial,4,5,5,3,4,5,4,3,2,3,3,5,5,5,5,3,3
+A01178505,90,90,2,Male,20,Mexicana,Mechatronics,3,2,4,5,3,4,5,1,1,4,4,5,4,2,5,5,5
+A01198579,60,60,2,Male,21,Mexicana,Mechanics,3,3,5,3,4,3,4,2,2,3,2,4,4,3,3,2,2
+A01285903,70,80,2,Male,20,Mexicana,Mechatronics,1,4,5,1,3,4,4,1,1,2,3,2,5,4,5,5,4
+A00837012,50,60,1,Male,20,Mexicana,Electronics,2,2,3,1,1,2,2,1,1,5,1,1,5,5,4,2,4
+A00837012,50,60,1,Male,20,Mexicana,Electronics,1,2,2,1,4,1,4,3,1,4,1,1,5,5,5,4,4
+A01285907,80,100,4,Female,20,Mexicana,Biomedics,3,3,4,2,3,2,3,2,2,3,3,4,3,3,4,3,4
+A00836242,60,80,4,Female,20,Mexicana,Mechatronics,5,5,5,3,5,3,4,1,3,2,4,4,5,5,5,5,3
+A00840209,40,60,2,Male,19,Mexicana,Industrial,5,5,5,5,4,5,5,4,5,5,5,5,5,5,5,5,5
+A01230729,100,70,3,Female,20,Mexicana,Mechatronics,4,4,5,3,3,4,4,3,3,3,3,4,3,4,4,3,4
+A01660070,100,70,2,Male,20,Mexicana,Mechanics,1,2,5,1,1,1,5,1,1,4,5,5,5,2,4,1,5
+A01230895,80,60,3,Male,20,Mexicana,Mechatronics,3,5,5,2,4,4,4,4,4,4,3,4,3,3,4,4,3
+A00839830,80,60,3,Male,19,Mexicana,Mechatronics,1,1,5,1,3,3,3,1,1,3,1,3,4,3,5,3,4
+A01230953,90,70,3,Female,20,Mexicana,Biotechnology,4,3,5,4,3,4,3,2,2,2,2,4,4,3,5,4,4
+A00838710,90,70,3,Male,20,Guatemala ,Industrial,1,4,5,1,5,3,5,1,3,5,3,5,5,3,5,2,2
+A01234668,100,80,3,Female,21,Mexicana,Industrial,3,4,5,1,2,3,3,1,1,4,2,1,3,1,4,2,5
+A01236819,60,50,3,Male,21,Mexicana,Mechatronics,4,4,5,1,4,4,5,1,1,4,3,4,4,1,5,1,4
+A01233780,70,60,3,Female,20,Estados Unidos,Mechatronics,1,2,5,2,5,2,5,2,1,4,2,5,3,3,5,2,1
+A00839299,70,60,3,Male,20,Mexicana,Biomedics,1,2,5,1,3,1,5,2,1,5,4,5,1,1,3,4,3
+A01352334,80,70,3,Male,21,Mexicana,Civil,3,3,3,1,3,1,2,1,3,4,1,3,5,4,5,5,4
+A01234703,80,70,3,Male,20,Mexicana,Food Sciences,3,3,2,3,3,2,3,3,3,3,3,4,3,4,3,3,4
+A01234693,80,70,3,Male,20,Mexicana,Computational Technologies,1,4,3,5,3,2,3,4,4,2,2,4,4,2,4,4,4
+A01569161,80,70,3,Female,20,Mexicana,Biomedics,2,4,5,2,5,2,5,2,2,3,2,5,4,4,5,2,2
+A01233767,90,80,3,Male,21,Mexicana,Industrial,2,4,2,1,3,3,3,2,1,5,3,3,4,4,2,1,2
+A00839862,90,80,3,Male,19,Mexicana,Industrial,1,2,3,4,2,5,2,1,1,1,5,1,5,2,4,3,3
+A01234688,100,90,3,Female,19,Mexicana,Biomedics,2,4,5,3,4,3,3,3,3,3,3,3,3,3,3,3,3
+A00839763,60,60,3,Male,19,Mexicana,Biomedics,1,3,4,1,3,2,4,1,3,4,4,5,5,1,5,1,5
+A00838586,60,60,3,Female,21,Mexicana,Industrial,3,4,5,2,3,4,3,3,3,4,3,5,5,3,3,3,3
+A01722876,90,90,3,Male,20,Mexicana,Mechanics,5,3,4,1,2,3,3,3,1,3,1,1,4,3,5,2,2
+A01722916,100,100,3,Female,20,Mexicana,Industrial,1,1,4,1,2,1,3,1,1,4,4,5,5,1,5,3,3
+A01234993,90,90,3,Female,20,Mexicana,Sustainable development,3,3,4,1,4,2,4,4,1,5,1,2,2,3,3,2,2
+A01236029,100,100,3,Male,20,Mexicana,Industrial Physics ,1,3,4,1,1,1,3,5,1,5,5,1,1,1,5,1,1
+A01231700,70,70,3,Female,20,Mexicana,Industrial,1,1,5,1,3,3,5,1,1,3,3,4,4,2,5,5,3
+A01233869,90,90,3,Male,21,Mexicana,Industrial,3,3,5,1,3,3,4,2,2,3,3,4,5,5,5,2,2
+A01231885,100,100,3,Female,20,Estados Unidos ,Mechatronics,2,3,5,1,3,3,5,1,1,3,3,4,2,3,4,1,4
+A01231299,90,90,3,Male,20,Mexicana,Mechatronics,5,5,5,5,5,5,5,3,3,3,3,2,5,3,4,4,4
+A01235986,100,100,3,Male,19,Mexicana,Mechatronics,1,5,5,3,5,5,5,4,4,5,5,2,4,5,5,5,5
+A01230938,80,80,3,Male,19,Mexicana,Mechatronics,5,5,5,3,5,3,5,3,5,5,4,5,5,5,5,5,5
+A01280604,30,30,3,Male,21,Mexicana,Industrial,2,5,4,1,3,3,4,2,2,3,3,5,4,3,4,1,1
+A00839516,80,80,3,Female,19,Mexicana,Industrial,4,4,3,3,3,2,4,4,3,3,4,3,5,5,5,5,3
+A00839100,90,90,3,Male,19,Nicaragua ,Civil,3,3,3,3,3,3,3,1,3,3,3,1,5,4,3,4,5
+A01230735,90,100,3,Male,19,Mexicana,Civil,4,3,4,4,4,5,3,2,2,4,4,5,4,3,3,4,4
+A01233724,90,100,3,Female,20,Mexicana,Industrial,2,2,5,1,3,2,4,1,1,5,1,5,2,1,5,2,4
+A01247112,90,100,3,Female,19,Mexicana,Mechatronics,3,5,5,2,4,3,4,2,2,4,2,5,4,3,5,2,4
+A01571669,90,100,3,Male,21,Mexicana,Industrial,4,4,5,1,3,3,4,1,1,1,3,4,5,2,5,1,1
+A01234640,80,90,3,Male,20,Mexicana,Mechatronics,2,2,4,1,3,3,3,1,1,1,2,3,4,3,4,3,2
+A00838670,80,90,3,Male,19,Mexicana,Mechatronics,2,4,5,2,4,3,5,1,1,4,1,5,3,4,5,2,4
+A00840500,80,90,3,Male,20,Mexicana,Biomedics,3,3,5,1,4,3,5,1,1,4,4,4,4,2,5,3,1
+A00839502,80,90,3,Male,20,Mexicana,Industrial,2,3,3,3,2,1,2,1,2,3,3,3,2,3,2,1,2
+a01234625,70,80,3,Female,20,Mexicana,Innovation and Transformation ,3,3,4,3,2,3,2,2,3,3,4,4,5,5,5,3,4
+A01231242,70,80,3,Female,20,Mexicana,Innovation and Transformation ,4,4,3,4,2,5,3,1,4,1,5,5,5,5,4,5,3
+A01236500,70,80,3,Female,20,Mexicana,Mechatronics,5,5,5,4,4,4,4,4,4,4,2,4,2,5,5,3,5
+A01233738,70,80,3,Male,21,Mexicana,Mechatronics,3,3,3,1,1,2,3,1,1,1,1,1,5,4,5,5,4
+A00838120,70,80,3,Male,21,Mexicana,Mechatronics,4,3,5,4,2,5,3,1,1,2,3,2,5,2,5,1,5
+A00838654,60,70,3,Male,20,El Salvador,Biomedics,2,3,3,1,2,1,3,3,2,3,2,3,4,3,4,4,4
+A01230896,60,70,3,Female,20,Mexicana,Industrial,3,3,4,1,3,3,4,1,1,3,2,2,1,3,5,1,3
+A01236114,60,70,3,Male,20,Mexicana,Industrial,3,4,5,5,4,2,4,3,3,4,5,2,5,5,3,5,5
+A01230955,60,70,3,Male,20,Mexicana,Mechatronics,5,5,5,3,5,5,3,2,1,3,1,1,1,3,4,3,4
+A00839633,60,70,3,Male,20,Mexicana,Mechatronics,2,1,3,1,2,1,2,1,1,1,1,4,5,3,5,5,5
+A01231701,80,100,3,Female,20,Mexicana,Mechatronics,1,3,5,3,5,4,5,1,1,4,2,3,5,3,4,3,5
+A01233788,40,50,3,Male,20,Mexicana,Mechatronics,1,1,4,1,3,1,2,1,2,4,1,4,2,1,3,1,2
+A00838724,40,50,3,Female,19,Mexicana,Innovation and Development,1,2,5,1,3,1,4,2,2,4,1,4,5,5,5,4,5
+A00838303,80,100,3,Female,20,Mexicana,Biotechnology,3,4,4,1,3,5,3,1,2,3,3,5,5,3,5,5,1
+a00839475,70,90,3,Male,18,Mexicana,Mechanics,5,4,5,1,3,3,3,1,3,5,5,5,5,5,5,5,5
+A00837839,70,90,3,Male,21,Mexicana,Mechanics,1,2,5,3,4,2,4,1,1,5,4,4,4,2,4,2,3
+A00838941,60,80,3,Male,21,Mexicana,Industrial,1,1,3,1,1,2,2,1,1,2,3,3,5,1,5,5,2
+A00840457,60,80,3,Male,21,Mexicana,Industrial,4,4,5,2,3,5,4,4,4,3,4,5,4,4,4,4,5
+A00838501,60,80,3,Male,20,Mexicana,Mechanics,2,3,4,3,5,3,4,1,1,3,4,5,2,1,4,4,2
+A01236872,60,80,3,Male,20,Mexicana,Computational Technologies,2,3,4,5,4,3,4,3,5,4,5,5,5,3,5,5,4
+A01233727,60,80,3,Male,19,Mexicana,Mechatronics,5,5,5,2,2,3,5,2,2,3,3,3,4,4,5,3,2
+A00840831,60,80,3,Male,20,Mexicana,Industrial,4,4,5,2,4,4,4,1,1,3,3,4,5,5,5,3,5
+A00838809,50,70,3,Male,20,Mexicana,Biomedics,2,2,5,1,4,1,4,1,2,5,1,4,3,3,4,1,5
+A00838798,40,60,3,Male,19,Mexicana,Mechanics,2,4,5,3,5,5,5,1,1,1,1,1,4,1,5,1,1
+A01230991,60,90,3,Male,20,Mexicana,Mechatronics,3,2,4,4,3,4,4,4,1,3,4,2,3,3,3,5,1
+A01233871,50,80,3,Male,19,Mexicana,Mechanics,2,5,5,4,5,5,5,4,4,3,5,5,3,5,5,5,3
+A01234644,50,90,3,Male,19,Mexicana,Computational Technologies,5,5,5,3,3,5,4,2,4,3,5,5,5,5,5,5,5
+A00227669,40,100,3,Male,20,Mexicana,Mechatronics,5,4,5,1,4,2,3,1,1,3,3,5,5,4,5,3,5
+A01231833,40,100,3,Male,19,Mexicana,Mechatronics,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4,4
+A01233775,20,70,3,Male,20,Mexicana,Industrial,4,4,4,3,3,3,3,3,3,3,3,4,3,3,5,5,5

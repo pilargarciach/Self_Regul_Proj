@@ -1,0 +1,90 @@
+,Group,ID,Pre,Post,Program,Gender,Age,RegulacionExterna,RegulacionIntroyectada,RegulacionIdentificada,RegulacionIntrinseca,Self_Regulation,sr_level,GroupSize,Delta
+1,1,A00838702,50,60,Computational Technologies,Female,20,16,21,11,11,59,High,6,10
+2,1,A00837012,50,60,Electronics,Male,20,12,14,8,8,42,Low,6,10
+3,1,A00838490,70,40,Mechanics,Male,19,12,15,11,10,48,Low,6,-30
+4,1,A00839215,60,60,Industrial,Female,20,15,18,13,9,55,High,6,0
+5,1,A00837012,50,60,Electronics,Male,20,12,16,8,12,48,Low,6,10
+6,1,A01572041,100,90,Biomedics,Female,19,17,12,12,11,52,Low,6,-10
+7,2,A01285825,60,60,Mechanics,Female,20,8,11,13,10,42,Low,10,0
+8,2,A00840058,60,50,Mechanics,Male,19,16,17,15,12,60,High,10,-10
+9,2,A00839922,40,50,Industrial,Male,19,21,13,15,11,60,High,10,10
+10,2,A01285835,60,80,Mechatronics,Female,20,15,18,14,10,57,High,10,20
+11,2,A00838474,80,80,Innovation and Transformation,Female,20,11,16,15,15,57,High,10,0
+12,2,A01285903,70,80,Mechatronics,Male,20,18,15,12,9,54,Low,10,10
+13,2,A00840209,40,60,Industrial,Male,19,25,29,15,14,83,High,10,20
+14,2,A01660070,100,70,Mechanics,Male,20,13,12,14,10,49,Low,10,-30
+15,2,A01198579,60,60,Mechanics,Male,21,14,15,12,11,52,Low,10,0
+16,2,A01178505,90,90,Mechatronics,Male,20,20,16,14,12,62,High,10,0
+17,3,A01230729,100,70,Mechatronics,Female,20,17,21,13,10,61,High,69,-30
+18,3,A01230895,80,60,Mechatronics,Male,20,17,21,13,12,63,High,69,-20
+19,3,A00839830,80,60,Mechatronics,Male,19,12,11,13,9,45,Low,69,-20
+20,3,A01230953,90,70,Biotechnology,Female,20,18,18,14,8,58,High,69,-20
+21,3,A00838710,90,70,Industrial,Male,20,14,14,15,15,58,High,69,-20
+22,3,A01234668,100,80,Industrial,Female,21,13,13,10,9,45,Low,69,-20
+23,3,A01236819,60,50,Mechatronics,Male,21,16,12,14,13,55,High,69,-10
+24,3,A01233780,70,60,Mechatronics,Female,20,10,11,15,14,50,Low,69,-10
+25,3,A00839299,70,60,Biomedics,Male,20,11,10,13,13,47,Low,69,-10
+26,3,A01352334,80,70,Civil,Male,21,15,16,11,9,51,Low,69,-10
+27,3,A01234703,80,70,Food Sciences,Male,20,14,20,9,9,52,Low,69,-10
+28,3,A01234693,80,70,Computational Technologies,Male,20,13,23,11,8,55,High,69,-10
+29,3,A01569161,80,70,Biomedics,Female,20,12,16,15,13,56,High,69,-10
+30,3,A01233767,90,80,Industrial,Male,21,13,14,7,11,45,Low,69,-10
+31,3,A00839862,90,80,Industrial,Male,19,19,13,8,5,45,Low,69,-10
+32,3,A01234688,100,90,Biomedics,Female,19,14,19,11,10,54,Low,69,-10
+33,3,A00839763,60,60,Biomedics,Male,19,13,14,14,11,52,Low,69,0
+34,3,A00838586,60,60,Industrial,Female,21,18,18,13,10,59,High,69,0
+35,3,A01722876,90,90,Mechanics,Male,20,15,13,10,8,46,Low,69,0
+36,3,A01722916,100,100,Industrial,Female,20,14,8,14,9,45,Low,69,0
+37,3,A01234993,90,90,Sustainable development,Female,20,10,14,9,13,46,Low,69,0
+38,3,A01236029,100,100,Industrial Physics,Male,20,9,12,10,9,40,Low,69,0
+39,3,A01231700,70,70,Industrial,Female,20,16,9,14,11,50,Low,69,0
+40,3,A01233869,90,90,Industrial,Male,21,16,15,14,10,55,High,69,0
+41,3,A01231885,100,100,Mechatronics,Female,20,11,13,13,11,48,Low,69,0
+42,3,A01231299,90,90,Mechatronics,Male,20,22,23,11,13,69,High,69,0
+43,3,A01235986,100,100,Mechatronics,Male,19,20,26,12,15,73,High,69,0
+44,3,A01230938,80,80,Mechatronics,Male,19,22,26,15,15,78,High,69,0
+45,3,A01280604,30,30,Industrial,Male,21,13,14,13,10,50,Low,69,0
+46,3,A00839516,80,80,Industrial,Female,19,20,22,11,10,63,High,69,0
+47,3,A00839100,90,90,Civil,Male,19,18,19,7,9,53,Low,69,0
+48,3,A01230735,90,100,Civil,Male,19,21,18,12,11,62,High,69,10
+49,3,A01233724,90,100,Industrial,Female,20,9,10,15,12,46,Low,69,10
+50,3,A01247112,90,100,Mechatronics,Female,19,14,18,15,12,59,High,69,10
+51,3,A01571669,90,100,Industrial,Male,21,16,10,14,8,48,Low,69,10
+52,3,A01234640,80,90,Mechatronics,Male,20,14,10,11,7,42,Low,69,10
+53,3,A00838670,80,90,Mechatronics,Male,19,11,16,15,13,55,High,69,10
+54,3,A00840500,80,90,Biomedics,Male,20,17,9,14,13,53,Low,69,10
+55,3,A00839502,80,90,Industrial,Male,20,9,14,8,7,38,Low,69,10
+56,3,a01234625,70,80,Innovation and Transformation,Female,20,18,20,13,7,58,High,69,10
+57,3,A01231242,70,80,Innovation and Transformation,Female,20,24,21,12,6,63,High,69,10
+58,3,A01236500,70,80,Mechatronics,Female,20,16,27,14,12,69,High,69,10
+59,3,A01233738,70,80,Mechatronics,Male,21,16,14,9,5,44,Low,69,10
+60,3,A00838120,70,80,Mechatronics,Male,21,18,16,12,7,53,Low,69,10
+61,3,A00838654,60,70,Biomedics,Male,20,13,16,10,8,47,Low,69,10
+62,3,A01230896,60,70,Industrial,Female,20,10,12,11,10,43,Low,69,10
+63,3,A01236114,60,70,Industrial,Male,20,20,25,10,12,67,High,69,10
+64,3,A01230955,60,70,Mechatronics,Male,20,15,18,10,11,54,Low,69,10
+65,3,A00839633,60,70,Mechatronics,Male,20,14,12,12,5,43,Low,69,10
+66,3,A01231701,80,100,Mechatronics,Female,20,15,16,12,14,57,High,69,20
+67,3,A01233788,40,50,Mechatronics,Male,20,6,8,11,9,34,Low,69,10
+68,3,A00838724,40,50,Innovation and Development,Female,19,12,17,14,11,54,Low,69,10
+69,3,A00838303,80,100,Biotechnology,Female,20,21,12,14,9,56,High,69,20
+70,3,a00839475,70,90,Mechanics,Male,18,23,19,15,11,68,High,69,20
+71,3,A00837839,70,90,Mechanics,Male,21,13,12,13,13,51,Low,69,20
+72,3,A00838941,60,80,Industrial,Male,21,16,7,11,5,39,Low,69,20
+73,3,A00840457,60,80,Industrial,Male,21,21,23,14,10,68,High,69,20
+74,3,A00838501,60,80,Mechanics,Male,20,15,11,13,12,51,Low,69,20
+75,3,A01236872,60,80,Computational Technologies,Male,20,20,23,14,12,69,High,69,20
+76,3,A01233727,60,80,Mechatronics,Male,19,18,17,13,10,58,High,69,20
+77,3,A00840831,60,80,Industrial,Male,20,19,18,14,11,62,High,69,20
+78,3,A00838809,50,70,Biomedics,Male,20,8,14,13,13,48,Low,69,20
+79,3,A00838798,40,60,Mechanics,Male,19,13,11,11,11,46,Low,69,20
+80,3,A01230991,60,90,Mechatronics,Male,20,19,15,9,10,53,Low,69,30
+81,3,A01233871,50,80,Mechanics,Male,19,20,25,15,13,73,High,69,30
+82,3,A01234644,50,90,Computational Technologies,Male,19,25,24,15,10,74,High,69,40
+83,3,A00227669,40,100,Mechatronics,Male,20,18,16,15,10,59,High,69,60
+84,3,A01231833,40,100,Mechatronics,Male,19,20,24,12,12,68,High,69,60
+85,3,A01233775,20,70,Industrial,Male,20,18,21,13,9,61,High,69,50
+86,4,A00840185,60,50,Mechanics,Female,20,20,16,13,13,62,High,4,-10
+87,4,A00836242,60,80,Mechatronics,Female,20,22,20,14,11,67,High,4,20
+88,4,A01178438,60,60,Industrial,Female,20,20,21,15,11,67,High,4,0
+89,4,A01285907,80,100,Biomedics,Female,20,14,16,12,9,51,Low,4,20

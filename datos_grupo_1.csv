@@ -1,0 +1,7 @@
+"Group","ID","Pre","Post","Program","Gender","Age","RegulacionExterna","RegulacionIntroyectada","RegulacionIdentificada","RegulacionIntrinseca","Self_Regulation","sr_level","GroupSize","Delta"
+1,"A00838702",50,60,"Computational Technologies","Female",20,16,21,11,11,59,"High",6,10
+1,"A00837012",50,60,"Electronics","Male",20,12,14,8,8,42,"Low",6,10
+1,"A00838490",70,40,"Mechanics","Male",19,12,15,11,10,48,"Low",6,-30
+1,"A00839215",60,60,"Industrial","Female",20,15,18,13,9,55,"High",6,0
+1,"A00837012",50,60,"Electronics","Male",20,12,16,8,12,48,"Low",6,10
+1,"A01572041",100,90,"Biomedics","Female",19,17,12,12,11,52,"Low",6,-10

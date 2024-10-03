@@ -1,0 +1,5 @@
+,Group,ID,Pre,Post,Program,Gender,Age,RegulacionExterna,RegulacionIntroyectada,RegulacionIdentificada,RegulacionIntrinseca,Self_Regulation,sr_level,GroupSize,Delta
+86,4,A00840185,60,50,Mechanics,Female,20,20,16,13,13,62,High,4,-10
+87,4,A00836242,60,80,Mechatronics,Female,20,22,20,14,11,67,High,4,20
+88,4,A01178438,60,60,Industrial,Female,20,20,21,15,11,67,High,4,0
+89,4,A01285907,80,100,Biomedics,Female,20,14,16,12,9,51,Low,4,20
